@@ -18,7 +18,7 @@ async def on_ready():
 
 @bot.event
 async def on_message(message: discord.Message):
-    if message.author == bot.user: # ignore hisself message
+    if message.author == bot.user: # ignore itself message
         return
 
     channel = bot.get_channel(1565126360299741264)
